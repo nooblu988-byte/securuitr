@@ -1,0 +1,1 @@
+  for (const [n, f] of Object.entries(names).sort()) console.log('  /' + n + '  - + f);
